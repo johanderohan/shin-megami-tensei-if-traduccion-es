@@ -13,7 +13,9 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.4](../../releases/tag/v1.4)** (7 de noviembre de 2026).
+Última versión: **[v1.5](../../releases/tag/v1.5)** (21 de diciembre de 2026).
+
+**Novedades de la v1.5**. Corregidos los bloqueos y los fallos gráficos de la Catedral de las Sombras y de la pantalla del guardián con nombres largos. Algunos nombres se abrevian en las listas de fusión. Los diálogos se leen ahora sin sombra. Se han traducido los rótulos del guardián, sus puntos y la cantidad en la hoja de interfaz.
 
 **Novedades de la v1.4**: la «s» minúscula de la fuente pequeña (cabecera «Puntos» y nombres del
 grupo) ya no parece un 5.
@@ -42,8 +44,7 @@ EQUIPO, ESTADO, ORDEN); etiquetas y nombres largos abreviados para que quepan en
 
 Detalles técnicos:
 
-- Fuente proporcional nueva para diálogos, menús y combate, con el mismo color y sombra que
-  la original.
+- Fuente proporcional nueva para diálogos, menús y combate, con trazo claro sin sombra en los diálogos.
 - Los nombres del grupo se ven en el panel con una fuente redibujada.
 - La narración de los vídeos se ha vuelto a componer en castellano, con el mismo ritmo que el
   original.
@@ -71,12 +72,16 @@ Se ha jugado en emulador desde una partida nueva por el instituto. Se han compro
 El parche se ha aplicado sobre el BIN japonés original y el resultado se ha comparado byte a
 byte con la imagen probada.
 
+En la 1.5 se han completado fusiones de dos y tres demonios en pruebas dirigidas de Beetle PSX, con acceso directo a la Catedral y un grupo preparado en memoria. También se ha comprobado el progreso del guardián de Yumi con cinco guardianes y la salida al menú. EQUIPO funciona en las pruebas desde partida nueva. Hemos reproducido el bloqueo al restaurar un estado rápido de la 1.0 en Beetle PSX y DuckStation.
+
 **No se ha jugado una partida completa de principio a fin** ni se ha probado en consola real.
 La negociación con demonios, las tiendas, la Catedral de las Sombras, las mazmorras y los
 finales no se han recorrido dentro de una partida: sus textos se han revisado en los datos del
 disco y los vídeos de los finales se han comprobado decodificándolos. La traducción y su
 revisión se han hecho con asistencia de IA, sin revisores humanos independientes. Si
 encuentras un error, abre una incidencia con una captura.
+
+**Si se bloquea EQUIPO al actualizar**, comprueba la barra del menú de campo. Si ves «EQUIP» en lugar de «EQUIPO», puedes estar ejecutando la 1.0 o haber recuperado su código desde un estado rápido. Haz una copia de la tarjeta de memoria. Si solo tienes un estado rápido, conserva también ese archivo y guarda desde el propio juego en cuanto puedas, con la versión que lo creó. Cierra la emulación por completo, abre el CUE de la nueva versión sin reanudar y carga desde la tarjeta. Si vuelve a fallar, indica el MD5 del BIN traducido, la versión del emulador, el personaje y si ocurre al abrir EQUIPO o al elegir una categoría.
 
 ## Cómo aplicar el parche
 
@@ -101,7 +106,7 @@ encuentras un error, abre una incidencia con una captura.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei If... (Japan).bin" parche.xdelta "Shin Megami Tensei if (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`b8ba2a13ddd701b9ed7a67876869b7a0`** (v1.4).
+5. Comprueba que el BIN resultante tiene el MD5 **`bb5eea9bb5c67b743143accce53a213f`** (v1.5).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei if (ES).cue`:
 
    ```
