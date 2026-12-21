@@ -13,7 +13,9 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.5](../../releases/tag/v1.5)** (21 de diciembre de 2026).
+Última versión: **[v1.6](../../releases/tag/v1.6)**.
+
+**Novedades de la v1.6**. El saludo del Amo en la Catedral de las Sombras se reparte en dos líneas para que «bienvenida» quepa dentro del cuadro. También se ha dividido una presentación de los demonios para dejar espacio a las razas y los nombres largos.
 
 **Novedades de la v1.5**. Corregidos los bloqueos y los fallos gráficos de la Catedral de las Sombras y de la pantalla del guardián con nombres largos. Algunos nombres se abrevian en las listas de fusión. Los diálogos se leen ahora sin sombra. Se han traducido los rótulos del guardián, sus puntos y la cantidad en la hoja de interfaz.
 
@@ -106,7 +108,7 @@ encuentras un error, abre una incidencia con una captura.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei If... (Japan).bin" parche.xdelta "Shin Megami Tensei if (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`bb5eea9bb5c67b743143accce53a213f`** (v1.5).
+5. Comprueba que el BIN resultante tiene el MD5 **`85027eb45b02167b4ad97bd3772a2167`** (v1.6).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei if (ES).cue`:
 
    ```
