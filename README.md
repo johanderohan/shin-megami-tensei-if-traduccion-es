@@ -13,7 +13,15 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.6](../../releases/tag/v1.6)**.
+Última versión: **[v1.7](../../releases/tag/v1.7)**.
+
+**Novedades de la v1.7**
+
+Se traducen las seis órdenes del submenú COMP (Invocar, Retirar, Liberar, Mapa, Curar y Fichas), la ayuda del mapa y las opciones de los marcadores. Los indicadores gráficos FIX y FREE siguen en inglés.
+
+Se acortan diez frases de negociación para dar más margen al texto. Falta confirmar si estos cambios cubren la conversación comunicada. Si ves un corte, indica el demonio, la frase y el lugar.
+
+En Beetle PSX se probó el menú activando el COMP en memoria y se revisó el mapa. Las frases se midieron en los archivos y se probó una combinación en una ventana de diagnóstico. Sin partida completa ni pruebas en consola física.
 
 **Novedades de la v1.6**. El saludo del Amo en la Catedral de las Sombras se reparte en dos líneas para que «bienvenida» quepa dentro del cuadro. También se ha dividido una presentación de los demonios para dejar espacio a las razas y los nombres largos.
 
@@ -108,7 +116,7 @@ encuentras un error, abre una incidencia con una captura.
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "Shin Megami Tensei If... (Japan).bin" parche.xdelta "Shin Megami Tensei if (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`85027eb45b02167b4ad97bd3772a2167`** (v1.6).
+5. Comprueba que el BIN resultante tiene el MD5 **`0f42d72ea786024bd8076b5eaacba2ba`** (v1.7).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Shin Megami Tensei if (ES).cue`:
 
    ```
